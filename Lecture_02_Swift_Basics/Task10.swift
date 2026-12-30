@@ -8,6 +8,7 @@ import Playgrounds
         if char == "a" || char == "e" || char == "i" || char == "o" || char == "u" {
             count += 1
         }
-        print ("Word: \(word), vowels in the word: \(count)")
     }
+    
+    print ("Word: \(word), vowels in the word: \(count)")
 }
